@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Новогодний адвент от Выпрямись · 21–31 декабря</title>
+<meta name="description" content="Новогодний адвент от Выпрямись. Даты: 21–31 декабря.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/logo-vypryamis.svg">
+<link rel="preload" href="assets/fonts/Benzin-Medium.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body style="margin:0;background:#fffcf2">
+
+<!-- Иллюстрации: один набор символов на всю страницу -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-fir" viewBox="0 0 100 130">
+      <rect x="44" y="108" width="12" height="20" rx="3" fill="#8a5a3b"/>
+      <path d="M50 4 82 50H64l26 30H66l28 32H6l28-32H10l26-30H18Z" fill="#027b58"/>
+      <path d="M50 4 82 50H64l26 30H66l28 32H50Z" fill="#01684b"/>
+      <path d="M34 50h18l-6 8-6-6-6 6Zm-8 30h26l-8 9-6-7-7 7-5-9Zm40 0h12l-6 7Zm-36 32h46l-9 8-8-7-8 7-8-7-8 7Z" fill="#fffcf2" opacity=".9"/>
+      <circle cx="40" cy="66" r="4.5" fill="#ec83db"/><circle cx="62" cy="94" r="4.5" fill="#fffcf2"/>
+      <circle cx="30" cy="100" r="4.5" fill="#134dbe"/><circle cx="58" cy="40" r="4" fill="#134dbe"/><circle cx="72" cy="72" r="4" fill="#ec83db"/>
+      <path d="m50 0 4 8 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1Z" fill="#ec83db"/>
+    </symbol>
+    <symbol id="i-flake" viewBox="0 0 40 40">
+      <g stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none">
+        <path d="M20 3v34M5.3 11.5l29.4 17M5.3 28.5l29.4-17"/>
+        <path d="m15 6 5 5 5-5M15 34l5-5 5 5M6 17l7-1-3-6M34 23l-7 1 3 6M6 23l7 1-3 6M34 17l-7-1 3-6"/>
+      </g>
+    </symbol>
+    <symbol id="i-gift" viewBox="0 0 100 100">
+      <rect x="12" y="40" width="76" height="54" rx="6" fill="#ec83db"/>
+      <rect x="6" y="28" width="88" height="18" rx="5" fill="#d662c3"/>
+      <rect x="43" y="28" width="14" height="66" fill="#134dbe"/>
+      <path d="M50 28c-8-14-30-20-28-6 1 8 18 7 28 6Zm0 0c8-14 30-20 28-6-1 8-18 7-28 6Z" fill="none" stroke="#134dbe" stroke-width="7" stroke-linejoin="round"/>
+      <circle cx="22" cy="60" r="3" fill="#fffcf2"/><circle cx="76" cy="74" r="3" fill="#fffcf2"/><circle cx="30" cy="80" r="3" fill="#fffcf2"/><circle cx="70" cy="54" r="3" fill="#fffcf2"/>
+    </symbol>
+    <symbol id="i-ball" viewBox="0 0 100 110">
+      <path d="M50 0v14" stroke="#b9b09a" stroke-width="3"/>
+      <rect x="40" y="12" width="20" height="12" rx="3" fill="#c9a43a"/>
+      <circle cx="50" cy="64" r="42" fill="#134dbe"/>
+      <path d="M10 56c26 10 54 10 80 0M12 76c25 9 51 9 76 0" stroke="#fffcf2" stroke-width="6" fill="none"/>
+      <path d="m24 64 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6" stroke="#ec83db" stroke-width="4" fill="none" transform="translate(0 2)"/>
+      <ellipse cx="34" cy="40" rx="8" ry="5" fill="#fff" opacity=".45" transform="rotate(-30 34 40)"/>
+    </symbol>
+    <symbol id="i-snowman" viewBox="0 0 100 130">
+      <circle cx="50" cy="94" r="32" fill="#fff" stroke="#134dbe" stroke-width="4"/>
+      <circle cx="50" cy="46" r="22" fill="#fff" stroke="#134dbe" stroke-width="4"/>
+      <rect x="32" y="8" width="36" height="22" rx="3" fill="#134dbe"/><rect x="24" y="26" width="52" height="7" rx="3" fill="#134dbe"/>
+      <circle cx="43" cy="44" r="3" fill="#1b1c21"/><circle cx="57" cy="44" r="3" fill="#1b1c21"/>
+      <path d="M50 50 68 54 50 56Z" fill="#f08a3c"/>
+      <path d="M28 66c14 6 30 6 44 0v10c-14 5-30 5-44 0Z" fill="#ec83db"/><path d="M60 72v22l8-2V72Z" fill="#ec83db"/>
+      <circle cx="50" cy="88" r="3.5" fill="#134dbe"/><circle cx="50" cy="102" r="3.5" fill="#134dbe"/>
+    </symbol>
+    <symbol id="i-candy" viewBox="0 0 60 110">
+      <path d="M18 104V34a14 14 0 0 1 28 0v6" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round"/>
+      <path d="M18 104V34a14 14 0 0 1 28 0v6" fill="none" stroke="#ec83db" stroke-width="13" stroke-linecap="round" stroke-dasharray="9 9"/>
+    </symbol>
+    <symbol id="i-mitten" viewBox="0 0 80 110">
+      <path d="M18 86V40c0-20 14-32 30-30 14 2 22 16 20 34l-2 42Z" fill="#134dbe"/>
+      <path d="M18 58c-12-4-18 6-12 16l12 12" fill="#134dbe"/>
+      <rect x="12" y="84" width="60" height="22" rx="8" fill="#fffcf2" stroke="#b9b09a" stroke-width="2"/>
+      <use href="#i-flake" x="30" y="34" width="26" height="26" color="#fffcf2"/>
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 100 100">
+      <path d="m50 4 13 29 31 3-23 21 7 31-28-16-28 16 7-31L6 36l31-3Z" fill="#ec83db" stroke="#d662c3" stroke-width="3" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-sock" viewBox="0 0 90 110">
+      <path d="M22 4h40v56l18 18c10 12-2 30-16 24L20 82c-6-4-8-10-8-16V4Z" fill="#ec83db"/>
+      <rect x="16" y="2" width="50" height="22" rx="6" fill="#fffcf2" stroke="#b9b09a" stroke-width="2"/>
+      <path d="M24 44h30M24 58h30" stroke="#fff" stroke-width="5" stroke-dasharray="6 6"/>
+    </symbol>
+    <!-- иконки открытых окошек -->
+    <symbol id="i-note" viewBox="0 0 60 60">
+      <circle cx="30" cy="30" r="30" fill="#134dbe"/>
+      <path d="M24 40V18l18-4v22" stroke="#fff" stroke-width="4" fill="none" stroke-linejoin="round"/>
+      <circle cx="20" cy="40" r="5.5" fill="#fff"/><circle cx="38" cy="36" r="5.5" fill="#fff"/>
+    </symbol>
+    <symbol id="i-back" viewBox="0 0 60 60">
+      <circle cx="30" cy="30" r="30" fill="#134dbe"/>
+      <circle cx="30" cy="14" r="5" fill="#fff"/>
+      <path d="M30 21v20M30 41l-7 10M30 41l7 10M18 18l12 9 12-9" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"/>
+    </symbol>
+    <symbol id="i-stretch" viewBox="0 0 60 60">
+      <circle cx="30" cy="30" r="30" fill="#027b58"/>
+      <circle cx="38" cy="15" r="5" fill="#fff"/>
+      <path d="M36 22 26 34l-10 4M26 34l4 14M36 22l10 12M30 48h-6" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24">
+      <rect x="4" y="10" width="16" height="12" rx="3" fill="currentColor"/>
+      <path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2.4" fill="none"/>
+      <circle cx="12" cy="16" r="1.8" fill="#fffcf2"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="vpa">
+
+<!-- ============ БЛОК 1: первый экран ============ -->
+<section class="hero" id="top">
+  <div class="snow" aria-hidden="true"></div>
+  <div class="wrap">
+    <header class="top">
+      <a class="logo" href="https://club.dimafivex.ru/" target="_blank" rel="noopener"><img src="assets/logo-vypryamis.svg" alt=""><b>Выпрямись</b></a>
+    </header>
+
+    <div class="hero__grid">
+      <div class="scene rv" aria-hidden="true">
+        <svg class="garland" viewBox="0 0 600 70" preserveAspectRatio="none">
+          <path d="M0 14C100 60 200 60 300 26S500 -4 600 30" stroke="#0d3b96" stroke-width="3" fill="none"/>
+          <g>
+            <g class="bulb"><rect x="38" y="30" width="7" height="7" fill="#0d3b96"/><ellipse cx="41.5" cy="46" rx="8" ry="11" fill="#ec83db"/></g>
+            <g class="bulb"><rect x="98" y="43" width="7" height="7" fill="#0d3b96"/><ellipse cx="101.5" cy="59" rx="8" ry="11" fill="#fffcf2"/></g>
+            <g class="bulb"><rect x="158" y="46" width="7" height="7" fill="#0d3b96"/><ellipse cx="161.5" cy="62" rx="8" ry="11" fill="#3a9b72"/></g>
+            <g class="bulb"><rect x="218" y="40" width="7" height="7" fill="#0d3b96"/><ellipse cx="221.5" cy="56" rx="8" ry="11" fill="#ec83db"/></g>
+            <g class="bulb"><rect x="278" y="30" width="7" height="7" fill="#0d3b96"/><ellipse cx="281.5" cy="46" rx="8" ry="11" fill="#fffcf2"/></g>
+            <g class="bulb"><rect x="338" y="18" width="7" height="7" fill="#0d3b96"/><ellipse cx="341.5" cy="34" rx="8" ry="11" fill="#3a9b72"/></g>
+            <g class="bulb"><rect x="398" y="10" width="7" height="7" fill="#0d3b96"/><ellipse cx="401.5" cy="26" rx="8" ry="11" fill="#ec83db"/></g>
+            <g class="bulb"><rect x="458" y="9" width="7" height="7" fill="#0d3b96"/><ellipse cx="461.5" cy="25" rx="8" ry="11" fill="#fffcf2"/></g>
+            <g class="bulb"><rect x="518" y="14" width="7" height="7" fill="#0d3b96"/><ellipse cx="521.5" cy="30" rx="8" ry="11" fill="#3a9b72"/></g>
+            <g class="bulb"><rect x="575" y="24" width="7" height="7" fill="#0d3b96"/><ellipse cx="578.5" cy="40" rx="8" ry="11" fill="#ec83db"/></g>
+          </g>
+        </svg>
+        <svg class="tree-big" viewBox="0 0 100 130"><use href="#i-fir"/></svg>
+        <svg class="tree-sm" viewBox="0 0 100 130"><use href="#i-fir"/></svg>
+
+        <figure class="tv">
+          <svg class="tv__ant" viewBox="0 0 130 52"><path d="M65 50 22 6M65 50l40-44" stroke="#fffcf2" stroke-width="4" stroke-linecap="round"/><circle cx="22" cy="6" r="6" fill="#ec83db"/><circle cx="105" cy="6" r="6" fill="#ec83db"/><ellipse cx="65" cy="50" rx="16" ry="6" fill="#fffcf2"/></svg>
+          <div class="tv__body">
+            <div class="tv__screen">
+              <video src="assets/dima.mp4" poster="assets/dima-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+            </div>
+            <div class="tv__panel"><span class="knob"></span><span class="knob knob--2"></span><span class="grill"><i></i><i></i><i></i><i></i><i></i></span></div>
+          </div>
+          <div class="tv__legs"><i></i><i></i></div>
+          <span class="tv__sticker">21–31<small>декабря</small></span>
+        </figure>
+
+        <svg class="gifts" viewBox="0 0 560 96" preserveAspectRatio="xMidYMax meet">
+          <use href="#i-gift" x="0" y="20" width="76" height="76"/>
+          <use href="#i-gift" x="62" y="44" width="52" height="52"/>
+          <use href="#i-ball" x="118" y="58" width="34" height="38"/>
+          <use href="#i-candy" x="404" y="30" width="34" height="66"/>
+          <use href="#i-gift" x="430" y="34" width="62" height="62"/>
+          <use href="#i-ball" x="494" y="54" width="38" height="42"/>
+        </svg>
+      </div>
+
+      <div class="info rv">
+        <h1 class="h1">Новогодний адвент от <span>Выпрямись</span></h1>
+        <p class="dates">Даты: <b>21–31 декабря</b></p>
+        <p class="lbl">Что внутри:</p>
+        <ul class="ticks">
+          <li>Кардио тренировки под новогодние хиты от Шагай дома!</li>
+          <li>Зарядки сутулости от Димы</li>
+          <li>Растяжки и зарядки от отеков от Ани</li>
+          <li>Секретный подарок от Димы</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="tape" aria-hidden="true"><div class="tape__in" id="tape"><span>Новогодний адвент от Выпрямись</span><span>Даты: 21–31 декабря</span><span>Секретный подарок от Димы</span></div></div>
+
+<!-- ============ БЛОК 2: адвент-календарь ============ -->
+<section class="cal" id="advent">
+  <div class="wrap">
+    <div class="box rv">
+      <div class="box__face">
+        <svg class="flakes" id="flakes" aria-hidden="true"></svg>
+        <ol class="grid">
+          <li class="win win--closed" style="grid-area:d21"><div class="win__in"><span class="num">21</span><svg class="lock"><use href="#i-lock"/></svg></div></li>
+
+          <li class="win win--open w2" style="grid-area:d22"><span class="door" aria-hidden="true"><b>22</b></span>
+            <div class="win__in"><span class="num">22 декабря</span><p class="txt">тренировка под новогодние хиты от Шагай Дома</p><svg class="ico" aria-hidden="true"><use href="#i-note"/></svg></div></li>
+
+          <li class="deco" style="grid-area:x1" aria-hidden="true"><svg viewBox="0 0 100 130"><use href="#i-fir"/></svg></li>
+          <li class="win win--closed" style="grid-area:d23"><div class="win__in"><span class="num">23</span><svg class="lock"><use href="#i-lock"/></svg></div></li>
+          <li class="win win--closed" style="grid-area:d24"><div class="win__in"><span class="num">24</span><svg class="lock"><use href="#i-lock"/></svg></div></li>
+
+          <li class="deco hide-m" style="grid-area:x2" aria-hidden="true"><svg viewBox="0 0 100 130"><use href="#i-snowman"/></svg></li>
+          <li class="win win--closed" style="grid-area:d25"><div class="win__in"><span class="num">25</span><svg class="lock"><use href="#i-lock"/></svg></div></li>
+
+          <li class="win win--open w2" style="grid-area:d26"><span class="door" aria-hidden="true"><b>26</b></span>
+            <div class="win__in"><span class="num">26 декабря</span><p class="txt">тренировка от Димы от сутулости</p><svg class="ico" aria-hidden="true"><use href="#i-back"/></svg></div></li>
+
+          <li class="win win--closed" style="grid-area:d27"><div class="win__in"><span class="num">27</span><svg class="lock"><use href="#i-lock"/></svg></div></li>
+          <li class="deco hide-m" style="grid-area:x3" aria-hidden="true"><svg viewBox="0 0 80 110"><use href="#i-mitten"/></svg></li>
+          <li class="win win--closed" style="grid-area:d28"><div class="win__in"><span class="num">28</span><svg class="lock"><use href="#i-lock"/></svg></div></li>
+          <li class="deco" style="grid-area:x4" aria-hidden="true"><svg viewBox="0 0 100 110"><use href="#i-ball"/></svg></li>
+
+          <li class="win win--open w2" style="grid-area:d29"><span class="door" aria-hidden="true"><b>29</b></span>
+            <div class="win__in"><span class="num">29 декабря</span><p class="txt">тренировка от Ани от отёков</p><svg class="ico" aria-hidden="true"><use href="#i-stretch"/></svg></div></li>
+
+          <li class="win win--closed" style="grid-area:d30"><div class="win__in"><span class="num">30</span><svg class="lock"><use href="#i-lock"/></svg></div></li>
+          <li class="deco hide-m" style="grid-area:x5" aria-hidden="true"><svg viewBox="0 0 90 110"><use href="#i-sock"/></svg></li>
+          <li class="deco hide-m" style="grid-area:x6" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#i-star"/></svg></li>
+
+          <li class="win win--gift w3" style="grid-area:d31"><div class="win__in">
+            <span class="rib-v" aria-hidden="true"></span><span class="rib-h" aria-hidden="true"></span>
+            <svg class="bow" viewBox="0 0 112 78" aria-hidden="true"><path d="M56 46C40 20 6 6 6 30s34 22 50 16Zm0 0c16-26 50-40 50-16s-34 22-50 16Z" fill="#ec83db" stroke="#d662c3" stroke-width="4" stroke-linejoin="round"/><path d="M50 46 36 76M62 46l14 30" stroke="#d662c3" stroke-width="10" stroke-linecap="round"/><circle cx="56" cy="44" r="10" fill="#d662c3"/></svg>
+            <span class="num">31</span>
+            <p class="txt">секретный подарок от Димы</p>
+          </div></li>
+
+          <li class="deco hide-m" style="grid-area:x7" aria-hidden="true"><svg viewBox="0 0 100 130"><use href="#i-fir"/></svg></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ БЛОК 3: понравится тем, кто ============ -->
+<section class="fans">
+  <div class="wrap fans__grid">
+    <h2 class="h2 rv">Адвент понравится <span>тем, кто:</span></h2>
+    <ul class="fans__list rv">
+      <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></span>любит музыку, движение и сюрпризы</li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7Z"/></svg></span>хочет ворваться в Новый год с легкостью и бодростью</li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7"/></svg></span>хочет почувствовать Новогоднее настроение</li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M3 13h18M12 9v12M12 9C10 5 6 4 6 7s4 2 6 2Zm0 0c2-4 6-5 6-2s-4 2-6 2Z"/></svg></span>Получить секретный подарок, прям как в детстве</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ БЛОК 4: цены ============ -->
+<section class="prices" id="prices">
+  <div class="snow" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="prices__card rv">
+      <ul class="rows">
+        <li><p class="what">Адвент-календарь + <button type="button" class="dot" data-dlg="club">полный доступ в клуб «Выпрямись»</button></p>
+          <p class="term">1 месяц за <b>1&nbsp;600&nbsp;руб</b></p>
+          <a class="btn btn--pink" href="https://club.dimafivex.ru/1-month_pay" target="_blank" rel="noopener" data-goal="advent_pay_1m">К оформлению</a></li>
+        <li><p class="what">Адвент-календарь + <button type="button" class="dot" data-dlg="club">полный доступ в клуб «Выпрямись»</button></p>
+          <p class="term">3 месяца за <b>3&nbsp;200&nbsp;руб</b></p>
+          <a class="btn btn--pink" href="https://club.dimafivex.ru/3-months_pay" target="_blank" rel="noopener" data-goal="advent_pay_3m">К оформлению</a></li>
+        <li><p class="what">Адвент-календарь + <button type="button" class="dot" data-dlg="club">полный доступ в клуб «Выпрямись»</button></p>
+          <p class="term">6 месяцев за <b>4&nbsp;400&nbsp;руб</b></p>
+          <a class="btn btn--pink" href="https://club.dimafivex.ru/6-months_pay" target="_blank" rel="noopener" data-goal="advent_pay_6m">К оформлению</a></li>
+        <li><p class="what">Адвент-календарь + <button type="button" class="dot" data-dlg="club">полный доступ в клуб «Выпрямись»</button></p>
+          <p class="term">12 месяцев за <b>6&nbsp;400&nbsp;руб</b></p>
+          <a class="btn btn--pink" href="https://club.dimafivex.ru/12-months_pay" target="_blank" rel="noopener" data-goal="advent_pay_12m">К оформлению</a></li>
+      </ul>
+      <p class="inst">Доступна рассрочка на 6 платежей</p>
+      <!-- TODO: оффер GetCourse «адвент 390 ₽» ещё не создан — заглушка -->
+      <a class="btn btn--line member" href="#" data-todo="advent-390">У меня есть абонемент и я хочу присоединиться к Адвенту за 390&nbsp;₽</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ подвал: как на club.dimafivex.ru ============ -->
+<footer class="foot">
+  <div class="wrap foot__row">
+    <div>© ИП Кириченко Д.П., 2024-2026<br>ИП Кириченко Дмитрий Павлович · ОГРНИП: 316222500086383 · ИНН: 222391942312</div>
+    <ul>
+      <li><a href="https://club.dimafivex.ru/privacy" target="_blank" rel="noopener">Политика конфиденциальности</a></li>
+      <li><a href="https://club.dimafivex.ru/offer" target="_blank" rel="noopener">Публичная оферта</a></li>
+      <li><a href="https://club.dimafivex.ru/safe" target="_blank" rel="noopener">Список противопоказаний</a></li>
+    </ul>
+  </div>
+</footer>
+
+<!-- попап: что входит в клуб — текст с club.dimafivex.ru -->
+<div class="dlg" id="dlg-club" role="dialog" aria-modal="true" aria-labelledby="dlg-club-t" hidden>
+  <div class="dlg__win">
+    <button class="dlg__x" type="button" aria-label="Закрыть">✕</button>
+    <p class="dlg__t" id="dlg-club-t">Полный доступ в клуб «Выпрямись»</p>
+    <div class="dlg__big"><div><b>11</b>программ</div><div><b>250+</b>тренировок</div></div>
+    <ul class="ticks">
+      <li>Поддержка чата участников и куратора</li>
+      <li>Дополнительные вебинары про здоровье</li>
+      <li>Понятные инструкции как подобрать программу под особенности осанки</li>
+      <li>Раздел вертикальных зарядок, которые легко выполнять прямо за рабочим местом</li>
+      <li>План ежедневных микро-разминок для тех, у кого мало времени на занятия</li>
+    </ul>
+  </div>
+</div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
